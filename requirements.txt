@@ -1,0 +1,6 @@
+dotenv
+langchain
+langchain-ollama
+langchain-openai
+openai
+streamlit
